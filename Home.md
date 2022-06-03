@@ -1,6 +1,7 @@
 Welcome to the JavaTraining_udemy wiki!
 ![image](https://user-images.githubusercontent.com/69728301/171814339-279ccde5-f009-4237-b9a0-95c451e40934.png)
-`package com.learn.basics;
+`
+package com.learn.basics;
 
 import java.lang.reflect.Array;
 
